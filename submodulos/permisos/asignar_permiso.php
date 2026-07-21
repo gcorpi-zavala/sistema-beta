@@ -156,9 +156,9 @@
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
         
         /* Botón de Regreso (Izquierda) */
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
 
         /* Botón de Cerrar Sesión (Derecha) */
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
@@ -228,7 +228,7 @@
 
         /* Estilo del botón de Guardar (Mostaza Oscuro) */
         .btn-submit { 
-            background-color: #b8860b; 
+            background-color: #046240; 
             color: white; 
             padding: 12px 20px; 
             border: none; 
@@ -240,12 +240,12 @@
             font-size: 1.1em; 
         }
         .btn-submit:hover { 
-            background-color: #a3750a;
+            background-color: #034C32;
         }
         
         /* Estilo para el botón de Seleccionar (Azul, para distinguirlo del guardar) */
         .btn-select {
-            background-color: #3498db;
+            background-color: #046240;
             color: white;
             padding: 10px 15px;
             border: none;
@@ -257,11 +257,11 @@
             margin-top: 10px;
         }
         .btn-select:hover {
-            background-color: #2980b9;
+            background-color: #034C32;
         }
 
 
-        .btn-lista { display: block; text-align: center; margin-top: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .btn-lista { display: block; text-align: center; margin-top: 20px; color: #046240; text-decoration: none; font-weight: bold; }
         .btn-lista i { margin-right: 5px; }
     </style>
 </head>

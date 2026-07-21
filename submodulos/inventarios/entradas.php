@@ -388,7 +388,7 @@ try {
         body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logo-module-separator { padding: 20px 0 20px; text-align: center; }
         .logo-module-separator img { max-width: 180px; height: auto; margin: 0 auto; }
@@ -555,7 +555,7 @@ try {
         
         /* Botón de Agregar Detalle */
         .btn-add-detalle {
-            background-color: #3498db;
+            background-color: #046240;
             color: white;
             border: none;
             padding: 8px 15px;
@@ -566,7 +566,7 @@ try {
             margin-top: 10px;
         }
         .btn-add-detalle:hover {
-            background-color: #2980b9;
+            background-color: #034C32;
         }
         
         /* Estilos para el pie de formulario */

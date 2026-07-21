@@ -153,9 +153,9 @@ $titulo_registro = ($nombre_usuario == 'Desconocido') ? 'Regístrate' : 'Registr
         /* CABECERA CORREGIDA - BASADA EN TU CÓDIGO ORIGINAL */
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logout-link:hover { background-color: #e74c3c; color: white; }
         
@@ -204,7 +204,7 @@ $titulo_registro = ($nombre_usuario == 'Desconocido') ? 'Regístrate' : 'Registr
             position: absolute;
             bottom: 15px;
             right: 15px;
-            background-color: #3498db;
+            background-color: #046240;
             color: white;
             width: 50px;
             height: 50px;
@@ -219,7 +219,7 @@ $titulo_registro = ($nombre_usuario == 'Desconocido') ? 'Regístrate' : 'Registr
         }
 
         .camera-input-trigger:hover {
-            background-color: #2980b9;
+            background-color: #034C32;
         }
 
         .checador-buttons {
@@ -285,7 +285,7 @@ $titulo_registro = ($nombre_usuario == 'Desconocido') ? 'Regístrate' : 'Registr
 
         .spinner {
             border: 8px solid #f3f3f3; /* Light grey */
-            border-top: 8px solid #3498db; /* Blue */
+            border-top: 8px solid #046240; /* Blue */
             border-radius: 50%;
             width: 60px;
             height: 60px;

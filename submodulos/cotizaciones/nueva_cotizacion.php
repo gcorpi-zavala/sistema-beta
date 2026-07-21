@@ -251,7 +251,7 @@ if (isset($_GET['success']) && $_GET['success'] == 'true' && isset($_GET['id']))
     body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
     .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
     .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-    .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+    .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
     .welcome-text i { margin-right: 5px; }
     .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
     .error-message, .exito-message { color: white; padding: 10px; border-radius: 4px; font-weight: bold; text-align: center; margin: 20px auto; max-width: 900px; }
@@ -406,7 +406,7 @@ if (isset($_GET['success']) && $_GET['success'] == 'true' && isset($_GET['id']))
         background-color: #f7f7f7;
     }
     .totales-table .grand-total {
-        background-color: #b8860b;
+        background-color: #046240;
         color: white;
         font-size: 1.1em;
     }
@@ -416,7 +416,7 @@ if (isset($_GET['success']) && $_GET['success'] == 'true' && isset($_GET['id']))
         display: block; 
         text-align: center; 
         margin-top: 20px; 
-        color: #3498db; /* Color de texto azul (visible sobre fondo blanco) */
+        color: #046240; /* Color de texto azul (visible sobre fondo blanco) */
         text-decoration: none; 
         font-weight: bold; 
         padding: 10px;
@@ -426,7 +426,7 @@ if (isset($_GET['success']) && $_GET['success'] == 'true' && isset($_GET['id']))
     }
     .btn-lista:hover {
         background-color: transparent; /* Fondo transparente al pasar el mouse */
-        color: #3498db; /* Mantener el color del texto */
+        color: #046240; /* Mantener el color del texto */
         border: 1px solid #ffffff; /* Mantener el borde blanco */
     }
     /* Limita el tamaño del logo en PC */
@@ -737,7 +737,7 @@ if (isset($_GET['success']) && $_GET['success'] == 'true' && isset($_GET['id']))
             </fieldset>
             
             <div style="margin-top: 25px; text-align: center;">
-                <button type="submit" name="guardar_cotizacion" class="btn-add-row" style="padding: 12px 30px; background-color: #b8860b;">
+                <button type="submit" name="guardar_cotizacion" class="btn-add-row" style="padding: 12px 30px; background-color: #046240;">
                     <i class="fas fa-save"></i> **Guardar Cotización**
                 </button>
             </div>

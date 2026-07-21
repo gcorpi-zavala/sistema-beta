@@ -249,7 +249,7 @@ $monto_anticipo_formato = '$' . number_format($monto_anticipo_db, 2);
         /* ESTILO RESTAURADO PARA EL BOTÓN "REGRESAR" */
         .welcome-text { 
             text-decoration: none; 
-            color: #3498db; 
+            color: #046240; 
             font-weight: bold; 
             padding: 5px 10px; 
             border: 1px solid transparent; 
@@ -259,7 +259,7 @@ $monto_anticipo_formato = '$' . number_format($monto_anticipo_db, 2);
             font-size: 1em; 
         }
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
         
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logout-link:hover { background-color: #e74c3c; color: white; }
@@ -558,8 +558,8 @@ $monto_anticipo_formato = '$' . number_format($monto_anticipo_db, 2);
             <a href="lista_cotizaciones.php" style="
                 padding: 10px 20px;
                 background-color: #ffffff; 
-                color: #3498db;
-                border: 1px solid #3498db;
+                color: #046240;
+                border: 1px solid #046240;
                 border-radius: 5px;
                 cursor: pointer;
                 font-size: 14px;

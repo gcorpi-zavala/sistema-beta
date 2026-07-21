@@ -232,7 +232,7 @@ function get_file_info($ruta_documento) {
         return [
             'type' => 'image', 
             'icon_class' => 'fas fa-image', 
-            'color' => '#3498db',
+            'color' => '#046240',
             'path' => $full_path
         ];
     } elseif ($extension === 'pdf') {
@@ -267,9 +267,9 @@ function get_file_info($ruta_documento) {
         body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logout-link:hover { background-color: #e74c3c; color: white; }
         .logo-module-separator { padding: 20px 0 20px; text-align: center; }
@@ -293,7 +293,7 @@ function get_file_info($ruta_documento) {
 
         .btn-crear { 
             display: inline-block; 
-            background-color: #b8860b; 
+            background-color: #046240; 
             color: white; 
             padding: 10px 15px; 
             border-radius: 4px; 
@@ -302,7 +302,7 @@ function get_file_info($ruta_documento) {
             margin-bottom: 20px; 
             transition: background-color 0.2s; 
         }
-        .btn-crear:hover { background-color: #a3750a; }
+        .btn-crear:hover { background-color: #034C32; }
         .btn-crear i { margin-right: 5px; }
 
         .monto-col { text-align: right; font-weight: bold; color: #2ecc71; }
@@ -397,7 +397,7 @@ function get_file_info($ruta_documento) {
 
         #editModalContent h2 {
             text-align: center;
-            color: #b8860b;
+            color: #046240;
             border-bottom: 1px solid #eee;
             padding-bottom: 10px;
             margin-top: 0;
@@ -428,7 +428,7 @@ function get_file_info($ruta_documento) {
         .form-area textarea { resize: vertical; min-height: 80px; }
 
         .btn-submit-edit {
-            background-color: #b8860b; 
+            background-color: #046240; 
             color: white;
             padding: 12px 20px;
             border: none;
@@ -440,7 +440,7 @@ function get_file_info($ruta_documento) {
             font-size: 1.1em;
             margin-top: 15px;
         }
-        .btn-submit-edit:hover { background-color: #a3750a; }
+        .btn-submit-edit:hover { background-color: #034C32; }
         
         /* --- ESTILOS DEL MODAL DE CONFIRMACIÓN DE ELIMINACIÓN --- */
         .modal-overlay-eliminar { /* Nuevo nombre para evitar conflicto */

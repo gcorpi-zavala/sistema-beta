@@ -183,7 +183,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['archivo_xml'])) {
         body { font-family: Arial, sans-serif; padding: 70px 20px; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 15px 0; z-index: 1000; }
         .header-content-wrapper { display: flex; justify-content: space-between; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; border: 1px solid #e74c3c; padding: 5px 10px; border-radius: 4px; }
         .form-area-wrapper, .preview-wrapper { max-width: 900px; margin: 20px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: left; }
         .error-message { background: #e74c3c; color: white; padding: 10px; border-radius: 4px; margin: 20px auto; max-width: 900px; text-align: center; }
@@ -198,9 +198,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['archivo_xml'])) {
         .summary-footer { text-align: right; margin-top: 20px; font-weight: bold; font-size: 1.1em; border-top: 1px solid #ddd; padding-top: 10px; }
         .summary-footer span { color: #003366; }
         .action-buttons { display: flex; gap: 20px; margin-top: 30px; }
-        .btn-confirm, .btn-submit { background: #b8860b; color: white; border: none; padding: 12px; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; font-size: 1.1em; }
+        .btn-confirm, .btn-submit { background: #046240; color: white; border: none; padding: 12px; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; font-size: 1.1em; }
         .btn-cancel { background: #95a5a6; color: white; text-decoration: none; padding: 12px; border-radius: 4px; text-align: center; width: 100%; font-weight: bold; font-size: 1.1em; display: block;}
-        .btn-lista { display: block; text-align: center; margin-top: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .btn-lista { display: block; text-align: center; margin-top: 20px; color: #046240; text-decoration: none; font-weight: bold; }
     </style>
 </head>
 <body>

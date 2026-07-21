@@ -348,7 +348,7 @@ try {
         body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logo-module-separator { padding: 20px 0 20px; text-align: center; }
         .logo-module-separator img { max-width: 180px; height: auto; margin: 0 auto; }
@@ -370,8 +370,8 @@ try {
         .data-table td:nth-child(3) { text-align: right; font-weight: bold; color: #e74c3c; }
         .data-table td:last-child { text-align: center; }
 
-        .btn-edit { color: #3498db; text-decoration: none; font-size: 1.1em; transition: color 0.2s; }
-        .btn-edit:hover { color: #2980b9; }
+        .btn-edit { color: #046240; text-decoration: none; font-size: 1.1em; transition: color 0.2s; }
+        .btn-edit:hover { color: #034C32; }
 
         /* Estilos Modal */
         .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.7); z-index: 1050; display: flex; justify-content: center; align-items: center; }
@@ -386,7 +386,7 @@ try {
         .detalle-table th { background-color: #f2f2f2; }
         .detalle-table .input-cantidad { width: 80px; }
         .btn-remove { background-color: #e74c3c; color: white; border: none; padding: 5px 10px; border-radius: 3px; cursor: pointer; font-weight: bold; }
-        .btn-add-detalle { background-color: #3498db; color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px; }
+        .btn-add-detalle { background-color: #046240; color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px; }
         .modal-buttons { display: flex; justify-content: space-between; gap: 10px; margin-top: 20px; }
         .btn-guardar-modal, .btn-cancelar-modal { flex-grow: 1; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; font-size: 1em; text-align: center; display: block; }
         .btn-cancelar-modal { background-color: #95a5a6; color: white; text-decoration: none; line-height: normal; }

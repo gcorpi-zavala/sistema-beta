@@ -158,7 +158,7 @@
         
         /* Estilo del botón de Iniciar Sesión */
         .btn-submit { 
-            background-color: #b8860b; /* Color corporativo/dorado */
+            background-color: #046240; /* Color corporativo/dorado */
             color: white; 
             padding: 12px 20px; 
             border: none; 
@@ -171,7 +171,7 @@
             margin-top: 10px;
         }
         .btn-submit:hover { 
-            background-color: #a3750a; 
+            background-color: #034C32; 
         }
 
         /* Enlace de recuperación (opcional) */
@@ -180,7 +180,7 @@
             text-align: center;
             margin-top: 15px;
             font-size: 0.9em;
-            color: #3498db;
+            color: #046240;
             text-decoration: none;
         }
         .forgot-password:hover {
