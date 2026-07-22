@@ -97,7 +97,7 @@
             z-index: 1000; 
             
             /* Estilos de diseño */
-            background-color: #046240; 
+            background-color: #ffffff;
             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
             padding: 15px 0; 
         }
