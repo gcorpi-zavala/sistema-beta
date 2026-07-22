@@ -247,9 +247,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id_cliente'])) {
         body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logout-link:hover { background-color: #e74c3c; color: white; }
         .logo-module-separator { padding: 20px 0 20px; text-align: center; }
@@ -330,7 +330,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id_cliente'])) {
         }
         .remove-btn:hover { background-color: #c0392b; }
         .add-btn {
-            background-color: #3498db;
+            background-color: #046240;
             color: white;
             border: none;
             padding: 10px 15px;
@@ -339,7 +339,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id_cliente'])) {
             transition: background-color 0.2s;
             margin-top: 15px;
         }
-        .add-btn:hover { background-color: #2980b9; }
+        .add-btn:hover { background-color: #034C32; }
 
         /* Estilos para la sección de Totales */
         #totales_container {
@@ -363,13 +363,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id_cliente'])) {
         }
         #totales_container .total-final {
             font-size: 1.3em;
-            color: #b8860b;
+            color: #046240;
             border-top: 3px double #34495e;
         }
 
 
         .btn-submit {
-            background-color: #b8860b;
+            background-color: #046240;
             color: white;
             padding: 12px 20px;
             border: none;
@@ -381,9 +381,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id_cliente'])) {
             font-size: 1.1em;
             margin-top: 30px;
         }
-        .btn-submit:hover { background-color: #a3750a; }
+        .btn-submit:hover { background-color: #034C32; }
 
-        .btn-lista { display: block; text-align: center; margin-top: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
+        .btn-lista { display: block; text-align: center; margin-top: 20px; color: #046240; text-decoration: none; font-weight: bold; }
         .btn-lista i { margin-right: 5px; }
 
         @media (max-width: 950px) {
@@ -559,7 +559,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id_cliente'])) {
                     </tr>
                     <tr>
                         <td class="label">IVA:</td>
-                        <td id="iva_status_value" style="font-weight: bold; color: #2980b9;">No Aplica</td>
+                        <td id="iva_status_value" style="font-weight: bold; color: #034C32;">No Aplica</td>
                     </tr>
                     <tr class="total-final">
                         <td class="label">TOTAL GENERAL:</td>

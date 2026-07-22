@@ -187,7 +187,7 @@ function get_pdf_path($pdf_ruta) {
         body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; border: 1px solid #e74c3c; padding: 5px 10px; border-radius: 4px; }
         .logo-module-separator img { max-width: 180px; margin-bottom: 10px; }
         .error-message { color: white; background-color: #e74c3c; padding: 10px; border-radius: 4px; max-width: 1200px; margin: 20px auto; }
@@ -197,7 +197,7 @@ function get_pdf_path($pdf_ruta) {
         .data-table th, .data-table td { padding: 12px; border: 1px solid #ddd; }
         .data-table th { background-color: #34495e; color: white; }
         .action-link { text-decoration: none; margin: 0 5px; font-size: 1.1em; }
-        .action-view { color: #3498db; }
+        .action-view { color: #046240; }
         .action-upload { color: #2ecc71; cursor: pointer; }
         .status-button { padding: 5px 10px; border-radius: 4px; font-weight: bold; border: none; color: white; }
         .status-timbrada { background-color: #2ecc71; }
@@ -210,7 +210,7 @@ function get_pdf_path($pdf_ruta) {
         .btn-submit-pdf { background-color: #2ecc71; color: white; padding: 12px; border: none; border-radius: 4px; width: 100%; cursor: pointer; font-weight: bold; margin-top: 15px; }
         
         /* Estilo para el UUID en el modal */
-        .uuid-display { background: #f4f4f4; padding: 10px; border-radius: 4px; font-family: monospace; font-size: 0.9em; color: #555; border-left: 4px solid #b8860b; margin: 10px 0; word-break: break-all; }
+        .uuid-display { background: #f4f4f4; padding: 10px; border-radius: 4px; font-family: monospace; font-size: 0.9em; color: #555; border-left: 4px solid #046240; margin: 10px 0; word-break: break-all; }
     </style>
 </head>
 <body>

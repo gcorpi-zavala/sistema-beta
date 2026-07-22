@@ -97,7 +97,7 @@
             z-index: 1000; 
             
             /* Estilos de diseño */
-            background-color: #ffffff; 
+            background-color: #ffffff;
             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
             padding: 15px 0; 
         }
@@ -178,10 +178,10 @@
             display: flex; 
             align-items: center; 
             text-align: left;
-            border-left: 5px solid #3498db; 
+            border-left: 5px solid #046240; 
             height: auto; 
         }
-        .modulo-card i { font-size: 2.5em; color: #3498db; margin-right: 15px; flex-shrink: 0; }
+        .modulo-card i { font-size: 2.5em; color: #046240; margin-right: 15px; flex-shrink: 0; }
         .modulo-info { flex-grow: 1; text-align: left; }
         .modulo-info h2 { font-size: 1.2em; margin: 0; }
         .modulo-card:hover {

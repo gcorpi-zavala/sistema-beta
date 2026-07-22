@@ -91,7 +91,7 @@
         /* Botón de Regreso (Izquierda) */
         .welcome-text {
             text-decoration: none;
-            color: #3498db; 
+            color: #046240; 
             font-weight: bold;
             padding: 5px 10px;
             border: 1px solid transparent; 
@@ -102,7 +102,7 @@
         }
 
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
 
         /* Contenedor del Botón (Queda a la derecha) */
         .logout-link {
@@ -159,10 +159,10 @@
             display: flex; 
             align-items: center; 
             text-align: left;
-            border-left: 5px solid #3498db; 
+            border-left: 5px solid #046240; 
             height: auto; 
         }
-        .modulo-card i { font-size: 2.5em; color: #3498db; margin-right: 15px; flex-shrink: 0; }
+        .modulo-card i { font-size: 2.5em; color: #046240; margin-right: 15px; flex-shrink: 0; }
         .modulo-info { flex-grow: 1; text-align: left; }
         .modulo-info h2 { font-size: 1.2em; margin: 0; }
         

@@ -89,9 +89,9 @@ try {
         body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logout-link:hover { background-color: #e74c3c; color: white; }
         .logo-module-separator { padding: 20px 0 20px; text-align: center; }
@@ -112,8 +112,8 @@ try {
         .status-missing { color: #7f8c8d; font-weight: bold; } /* GRIS para N/A */
 
         /* Estilos del Botón Principal */
-        .btn-principal { display: inline-block; background-color: #3498db; color: white; padding: 10px 15px; border-radius: 4px; text-decoration: none; font-weight: bold; margin-bottom: 20px; transition: background-color 0.2s; }
-        .btn-principal:hover { background-color: #2980b9; }
+        .btn-principal { display: inline-block; background-color: #046240; color: white; padding: 10px 15px; border-radius: 4px; text-decoration: none; font-weight: bold; margin-bottom: 20px; transition: background-color 0.2s; }
+        .btn-principal:hover { background-color: #034C32; }
         .btn-principal i { margin-right: 5px; }
 
         /* Estilos específicos de la tabla */
@@ -133,7 +133,7 @@ try {
         .filter-container label { font-weight: bold; color: #34495e; }
         .filter-container select { padding: 8px; border-radius: 4px; border: 1px solid #ccc; }
         .filter-container button {
-            background-color: #b8860b;
+            background-color: #046240;
             color: white;
             padding: 8px 15px;
             border: none;
@@ -142,7 +142,7 @@ try {
             font-weight: bold;
             transition: background-color 0.2s;
         }
-        .filter-container button:hover { background-color: #a3750a; }
+        .filter-container button:hover { background-color: #034C32; }
 
         @media (max-width: 768px) {
             .filter-container {

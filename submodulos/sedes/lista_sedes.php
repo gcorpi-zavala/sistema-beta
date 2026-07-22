@@ -151,9 +151,9 @@ try {
         body { font-family: Arial, sans-serif; padding: 70px 20px 30px 20px; margin: 0; background-color: #f8f8f8; text-align: center; }
         .page-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: #ffffff; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); padding: 15px 0; }
         .header-content-wrapper { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .welcome-text { text-decoration: none; color: #3498db; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
+        .welcome-text { text-decoration: none; color: #046240; font-weight: bold; padding: 5px 10px; border: 1px solid transparent; border-radius: 4px; transition: color 0.2s, background-color 0.2s; flex-shrink: 0; font-size: 1em; }
         .welcome-text i { margin-right: 5px; }
-        .welcome-text:hover { color: #2980b9; background-color: #ecf0f1; }
+        .welcome-text:hover { color: #034C32; background-color: #ecf0f1; }
         .logout-link { text-decoration: none; color: #e74c3c; font-weight: bold; padding: 5px 10px; border: 1px solid #e74c3c; border-radius: 4px; transition: background-color 0.2s, color 0.2s; flex-shrink: 0; }
         .logout-link:hover { background-color: #e74c3c; color: white; }
         .logo-module-separator { padding: 20px 0 20px; text-align: center; }
@@ -172,7 +172,7 @@ try {
         
         /* Estilos para las Acciones y Estado */
         .action-link { text-decoration: none; font-size: 1.2em; display: block; text-align: center; }
-        .action-edit { color: #3498db; }
+        .action-edit { color: #046240; }
         .btn-crear { display: inline-block; background-color: #2ecc71; color: white; padding: 10px 15px; border-radius: 44px; text-decoration: none; font-weight: bold; margin-bottom: 20px; transition: background-color 0.2s; }
         .btn-crear:hover { background-color: #27ae60; }
         .btn-crear i { margin-right: 5px; }
@@ -250,7 +250,7 @@ try {
             font-size: 1em; text-align: center; display: block; 
         }
         
-        .btn-guardar-modal { background-color: #a3750a; color: white; }
+        .btn-guardar-modal { background-color: #034C32; color: white; }
         .btn-guardar-modal:hover { background-color: #8c6407; }
 
         .btn-cancelar-modal { background-color: #95a5a6; color: white; text-decoration: none; line-height: normal; }
